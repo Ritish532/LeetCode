@@ -25,6 +25,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/Ritish532/LeetCode/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/Ritish532/LeetCode/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0303-range-sum-query-immutable](https://github.com/Ritish532/LeetCode/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0355-design-twitter](https://github.com/Ritish532/LeetCode/tree/main/0355-design-twitter/) | Medium |
 | [0901-online-stock-span](https://github.com/Ritish532/LeetCode/tree/main/0901-online-stock-span/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ritish532/LeetCode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
@@ -702,6 +703,7 @@
 | ------- | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Ritish532/LeetCode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Ritish532/LeetCode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Ritish532/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Ritish532/LeetCode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Search Tree
@@ -734,6 +736,7 @@
 | [0207-course-schedule](https://github.com/Ritish532/LeetCode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Ritish532/LeetCode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Ritish532/LeetCode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0386-lexicographical-numbers](https://github.com/Ritish532/LeetCode/tree/main/0386-lexicographical-numbers/) | Medium |
 | [0419-battleships-in-a-board](https://github.com/Ritish532/LeetCode/tree/main/0419-battleships-in-a-board/) | Medium |
 | [0463-island-perimeter](https://github.com/Ritish532/LeetCode/tree/main/0463-island-perimeter/) | Easy |
@@ -775,6 +778,7 @@
 | [0085-maximal-rectangle](https://github.com/Ritish532/LeetCode/tree/main/0085-maximal-rectangle/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Ritish532/LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0224-basic-calculator](https://github.com/Ritish532/LeetCode/tree/main/0224-basic-calculator/) | Hard |
+| [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0503-next-greater-element-ii](https://github.com/Ritish532/LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/Ritish532/LeetCode/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/Ritish532/LeetCode/tree/main/0856-score-of-parentheses/) | Medium |
@@ -1109,4 +1113,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Ritish532/LeetCode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
+## Iterator
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 <!---LeetCode Topics End-->
