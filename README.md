@@ -27,6 +27,7 @@
 | [0303-range-sum-query-immutable](https://github.com/Ritish532/LeetCode/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0355-design-twitter](https://github.com/Ritish532/LeetCode/tree/main/0355-design-twitter/) | Medium |
+| [0641-design-circular-deque](https://github.com/Ritish532/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 | [0901-online-stock-span](https://github.com/Ritish532/LeetCode/tree/main/0901-online-stock-span/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ritish532/LeetCode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Ritish532/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
@@ -159,6 +160,7 @@
 | [0565-array-nesting](https://github.com/Ritish532/LeetCode/tree/main/0565-array-nesting/) | Medium |
 | [0630-course-schedule-iii](https://github.com/Ritish532/LeetCode/tree/main/0630-course-schedule-iii/) | Hard |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Ritish532/LeetCode/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
+| [0641-design-circular-deque](https://github.com/Ritish532/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/Ritish532/LeetCode/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0695-max-area-of-island](https://github.com/Ritish532/LeetCode/tree/main/0695-max-area-of-island/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Ritish532/LeetCode/tree/main/0713-subarray-product-less-than-k/) | Medium |
@@ -1076,6 +1078,7 @@
 | [0146-lru-cache](https://github.com/Ritish532/LeetCode/tree/main/0146-lru-cache/) | Medium |
 | [0147-insertion-sort-list](https://github.com/Ritish532/LeetCode/tree/main/0147-insertion-sort-list/) | Medium |
 | [0355-design-twitter](https://github.com/Ritish532/LeetCode/tree/main/0355-design-twitter/) | Medium |
+| [0641-design-circular-deque](https://github.com/Ritish532/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1123,6 +1126,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
+| [0641-design-circular-deque](https://github.com/Ritish532/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 ## Iterator
 | Problem Name | Difficulty |
 | ------- | ------- |
