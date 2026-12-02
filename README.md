@@ -526,6 +526,7 @@
 | [1824-minimum-sideway-jumps](https://github.com/Ritish532/LeetCode/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [2050-parallel-courses-iii](https://github.com/Ritish532/LeetCode/tree/main/2050-parallel-courses-iii/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Ritish532/LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2327-number-of-people-aware-of-a-secret](https://github.com/Ritish532/LeetCode/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
 | [2786-visit-array-positions-to-maximize-score](https://github.com/Ritish532/LeetCode/tree/main/2786-visit-array-positions-to-maximize-score/) | Medium |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Ritish532/LeetCode/tree/main/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/Ritish532/LeetCode/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -859,6 +860,7 @@
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/Ritish532/LeetCode/tree/main/2138-divide-a-string-into-groups-of-size-k/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ritish532/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ritish532/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2327-number-of-people-aware-of-a-secret](https://github.com/Ritish532/LeetCode/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/Ritish532/LeetCode/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Ritish532/LeetCode/tree/main/3222-find-the-winning-player-in-coin-game/) | Easy |
 | [3324-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/Ritish532/LeetCode/tree/main/3324-find-the-sequence-of-strings-appeared-on-the-screen/) | Medium |
@@ -1130,6 +1132,7 @@
 | [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0641-design-circular-deque](https://github.com/Ritish532/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/Ritish532/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
+| [2327-number-of-people-aware-of-a-secret](https://github.com/Ritish532/LeetCode/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
 ## Iterator
 | Problem Name | Difficulty |
 | ------- | ------- |
