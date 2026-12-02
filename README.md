@@ -29,6 +29,7 @@
 | [0355-design-twitter](https://github.com/Ritish532/LeetCode/tree/main/0355-design-twitter/) | Medium |
 | [0641-design-circular-deque](https://github.com/Ritish532/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 | [0901-online-stock-span](https://github.com/Ritish532/LeetCode/tree/main/0901-online-stock-span/) | Medium |
+| [0933-number-of-recent-calls](https://github.com/Ritish532/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ritish532/LeetCode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Ritish532/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Sorting
@@ -84,6 +85,7 @@
 | ------- | ------- |
 | [0295-find-median-from-data-stream](https://github.com/Ritish532/LeetCode/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0901-online-stock-span](https://github.com/Ritish532/LeetCode/tree/main/0901-online-stock-span/) | Medium |
+| [0933-number-of-recent-calls](https://github.com/Ritish532/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ritish532/LeetCode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Array
 | Problem Name | Difficulty |
@@ -1127,6 +1129,7 @@
 | ------- | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0641-design-circular-deque](https://github.com/Ritish532/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
+| [0933-number-of-recent-calls](https://github.com/Ritish532/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 ## Iterator
 | Problem Name | Difficulty |
 | ------- | ------- |
