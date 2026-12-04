@@ -18,6 +18,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ritish532/LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ritish532/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2540-minimum-common-value](https://github.com/Ritish532/LeetCode/tree/main/2540-minimum-common-value/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ritish532/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -450,6 +451,7 @@
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Ritish532/LeetCode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3324-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/Ritish532/LeetCode/tree/main/3324-find-the-sequence-of-strings-appeared-on-the-screen/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Ritish532/LeetCode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ritish532/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Ritish532/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
