@@ -31,6 +31,7 @@
 | [0641-design-circular-deque](https://github.com/Ritish532/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 | [0901-online-stock-span](https://github.com/Ritish532/LeetCode/tree/main/0901-online-stock-span/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/Ritish532/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
+| [1286-iterator-for-combination](https://github.com/Ritish532/LeetCode/tree/main/1286-iterator-for-combination/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ritish532/LeetCode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Ritish532/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Sorting
@@ -429,6 +430,7 @@
 | [1092-shortest-common-supersequence](https://github.com/Ritish532/LeetCode/tree/main/1092-shortest-common-supersequence/) | Hard |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Ritish532/LeetCode/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/Ritish532/LeetCode/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1286-iterator-for-combination](https://github.com/Ritish532/LeetCode/tree/main/1286-iterator-for-combination/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Ritish532/LeetCode/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Ritish532/LeetCode/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Ritish532/LeetCode/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
@@ -697,6 +699,7 @@
 | [0526-beautiful-arrangement](https://github.com/Ritish532/LeetCode/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0784-letter-case-permutation](https://github.com/Ritish532/LeetCode/tree/main/0784-letter-case-permutation/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Ritish532/LeetCode/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [1286-iterator-for-combination](https://github.com/Ritish532/LeetCode/tree/main/1286-iterator-for-combination/) | Medium |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Ritish532/LeetCode/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 ## Database
 | Problem Name | Difficulty |
@@ -1159,4 +1162,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
+| [1286-iterator-for-combination](https://github.com/Ritish532/LeetCode/tree/main/1286-iterator-for-combination/) | Medium |
 <!---LeetCode Topics End-->
