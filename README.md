@@ -535,6 +535,7 @@
 | [2050-parallel-courses-iii](https://github.com/Ritish532/LeetCode/tree/main/2050-parallel-courses-iii/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Ritish532/LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/Ritish532/LeetCode/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
+| [2376-count-special-integers](https://github.com/Ritish532/LeetCode/tree/main/2376-count-special-integers/) | Hard |
 | [2786-visit-array-positions-to-maximize-score](https://github.com/Ritish532/LeetCode/tree/main/2786-visit-array-positions-to-maximize-score/) | Medium |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Ritish532/LeetCode/tree/main/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/Ritish532/LeetCode/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -576,6 +577,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/Ritish532/LeetCode/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Ritish532/LeetCode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2348-number-of-zero-filled-subarrays](https://github.com/Ritish532/LeetCode/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
+| [2376-count-special-integers](https://github.com/Ritish532/LeetCode/tree/main/2376-count-special-integers/) | Hard |
 | [2409-count-days-spent-together](https://github.com/Ritish532/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Ritish532/LeetCode/tree/main/3222-find-the-winning-player-in-coin-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ritish532/LeetCode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
