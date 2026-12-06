@@ -210,6 +210,7 @@
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Ritish532/LeetCode/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Ritish532/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1824-minimum-sideway-jumps](https://github.com/Ritish532/LeetCode/tree/main/1824-minimum-sideway-jumps/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Ritish532/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Ritish532/LeetCode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2050-parallel-courses-iii](https://github.com/Ritish532/LeetCode/tree/main/2050-parallel-courses-iii/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ritish532/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -579,6 +580,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/Ritish532/LeetCode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1510-stone-game-iv](https://github.com/Ritish532/LeetCode/tree/main/1510-stone-game-iv/) | Hard |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ritish532/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Ritish532/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/Ritish532/LeetCode/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Ritish532/LeetCode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2348-number-of-zero-filled-subarrays](https://github.com/Ritish532/LeetCode/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
@@ -615,6 +617,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/Ritish532/LeetCode/tree/main/0062-unique-paths/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Ritish532/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -704,6 +707,7 @@
 | [1286-iterator-for-combination](https://github.com/Ritish532/LeetCode/tree/main/1286-iterator-for-combination/) | Medium |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Ritish532/LeetCode/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/Ritish532/LeetCode/tree/main/1593-split-a-string-into-the-max-number-of-unique-substrings/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Ritish532/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -963,6 +967,7 @@
 | [0526-beautiful-arrangement](https://github.com/Ritish532/LeetCode/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0784-letter-case-permutation](https://github.com/Ritish532/LeetCode/tree/main/0784-letter-case-permutation/) | Medium |
 | [1310-xor-queries-of-a-subarray](https://github.com/Ritish532/LeetCode/tree/main/1310-xor-queries-of-a-subarray/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Ritish532/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Ritish532/LeetCode/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ritish532/LeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Ritish532/LeetCode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
@@ -970,6 +975,7 @@
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Ritish532/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Ritish532/LeetCode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ritish532/LeetCode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Ritish532/LeetCode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
