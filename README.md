@@ -273,6 +273,7 @@
 | [0890-find-and-replace-pattern](https://github.com/Ritish532/LeetCode/tree/main/0890-find-and-replace-pattern/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/Ritish532/LeetCode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1002-find-common-characters](https://github.com/Ritish532/LeetCode/tree/main/1002-find-common-characters/) | Easy |
+| [1079-letter-tile-possibilities](https://github.com/Ritish532/LeetCode/tree/main/1079-letter-tile-possibilities/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Ritish532/LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1345-jump-game-iv](https://github.com/Ritish532/LeetCode/tree/main/1345-jump-game-iv/) | Hard |
 | [1357-apply-discount-every-n-orders](https://github.com/Ritish532/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
@@ -430,6 +431,7 @@
 | [0936-stamping-the-sequence](https://github.com/Ritish532/LeetCode/tree/main/0936-stamping-the-sequence/) | Hard |
 | [1002-find-common-characters](https://github.com/Ritish532/LeetCode/tree/main/1002-find-common-characters/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/Ritish532/LeetCode/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [1079-letter-tile-possibilities](https://github.com/Ritish532/LeetCode/tree/main/1079-letter-tile-possibilities/) | Medium |
 | [1092-shortest-common-supersequence](https://github.com/Ritish532/LeetCode/tree/main/1092-shortest-common-supersequence/) | Hard |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Ritish532/LeetCode/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/Ritish532/LeetCode/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -707,6 +709,7 @@
 | [0526-beautiful-arrangement](https://github.com/Ritish532/LeetCode/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0784-letter-case-permutation](https://github.com/Ritish532/LeetCode/tree/main/0784-letter-case-permutation/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Ritish532/LeetCode/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [1079-letter-tile-possibilities](https://github.com/Ritish532/LeetCode/tree/main/1079-letter-tile-possibilities/) | Medium |
 | [1286-iterator-for-combination](https://github.com/Ritish532/LeetCode/tree/main/1286-iterator-for-combination/) | Medium |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Ritish532/LeetCode/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/Ritish532/LeetCode/tree/main/1593-split-a-string-into-the-max-number-of-unique-substrings/) | Medium |
@@ -762,6 +765,7 @@
 | ------- | ------- |
 | [0383-ransom-note](https://github.com/Ritish532/LeetCode/tree/main/0383-ransom-note/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/Ritish532/LeetCode/tree/main/0692-top-k-frequent-words/) | Medium |
+| [1079-letter-tile-possibilities](https://github.com/Ritish532/LeetCode/tree/main/1079-letter-tile-possibilities/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Ritish532/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2248-intersection-of-multiple-arrays](https://github.com/Ritish532/LeetCode/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [2284-sender-with-largest-word-count](https://github.com/Ritish532/LeetCode/tree/main/2284-sender-with-largest-word-count/) | Medium |
