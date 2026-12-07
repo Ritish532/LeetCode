@@ -1,12 +1,11 @@
 class Solution {
     public HashSet<String> set;
-    public void dfs(String tiles , int i , String s , boolean[] vis){
-        if(i == tiles.length()) return;
+    public void dfs(String tiles , String s , boolean[] vis){
         for(int j = 0 ; j < tiles.length() ; j++){
             if(!vis[j]){
                 vis[j] = true;
                 set.add(s+""+tiles.charAt(j));
-                dfs(tiles , i+1 , s+""+tiles.charAt(j) , vis);
+                dfs(tiles , s+""+tiles.charAt(j) , vis);
                 vis[j] = false;
             }
         }
@@ -14,7 +13,8 @@ class Solution {
     public int numTilePossibilities(String tiles) {
         set = new HashSet<>();
         boolean[] vis = new boolean[tiles.length()];
-        dfs(tiles , 0 , "" , vis);
+        dfs(tiles 
+        , "" , vis);
         return set.size();
     }
 }
