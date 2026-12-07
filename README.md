@@ -314,6 +314,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ritish532/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/Ritish532/LeetCode/tree/main/2178-maximum-split-of-positive-even-integers/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Ritish532/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2375-construct-smallest-number-from-di-string](https://github.com/Ritish532/LeetCode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Ritish532/LeetCode/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ritish532/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ritish532/LeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -455,6 +456,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ritish532/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2284-sender-with-largest-word-count](https://github.com/Ritish532/LeetCode/tree/main/2284-sender-with-largest-word-count/) | Medium |
 | [2288-apply-discount-to-prices](https://github.com/Ritish532/LeetCode/tree/main/2288-apply-discount-to-prices/) | Medium |
+| [2375-construct-smallest-number-from-di-string](https://github.com/Ritish532/LeetCode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 | [2409-count-days-spent-together](https://github.com/Ritish532/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/Ritish532/LeetCode/tree/main/2414-length-of-the-longest-alphabetical-continuous-substring/) | Medium |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Ritish532/LeetCode/tree/main/2483-minimum-penalty-for-a-shop/) | Medium |
@@ -717,6 +719,7 @@
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/Ritish532/LeetCode/tree/main/1593-split-a-string-into-the-max-number-of-unique-substrings/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Ritish532/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/Ritish532/LeetCode/tree/main/2178-maximum-split-of-positive-even-integers/) | Medium |
+| [2375-construct-smallest-number-from-di-string](https://github.com/Ritish532/LeetCode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -841,6 +844,7 @@
 | [1544-make-the-string-great](https://github.com/Ritish532/LeetCode/tree/main/1544-make-the-string-great/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Ritish532/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Ritish532/LeetCode/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
+| [2375-construct-smallest-number-from-di-string](https://github.com/Ritish532/LeetCode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
