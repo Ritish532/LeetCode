@@ -598,6 +598,7 @@
 | [2348-number-of-zero-filled-subarrays](https://github.com/Ritish532/LeetCode/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
 | [2376-count-special-integers](https://github.com/Ritish532/LeetCode/tree/main/2376-count-special-integers/) | Hard |
 | [2409-count-days-spent-together](https://github.com/Ritish532/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
+| [2698-find-the-punishment-number-of-an-integer](https://github.com/Ritish532/LeetCode/tree/main/2698-find-the-punishment-number-of-an-integer/) | Medium |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Ritish532/LeetCode/tree/main/3222-find-the-winning-player-in-coin-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ritish532/LeetCode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ritish532/LeetCode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -723,6 +724,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Ritish532/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/Ritish532/LeetCode/tree/main/2178-maximum-split-of-positive-even-integers/) | Medium |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Ritish532/LeetCode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
+| [2698-find-the-punishment-number-of-an-integer](https://github.com/Ritish532/LeetCode/tree/main/2698-find-the-punishment-number-of-an-integer/) | Medium |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/Ritish532/LeetCode/tree/main/3955-valid-binary-strings-with-cost-limit/) | Medium |
 ## Database
 | Problem Name | Difficulty |
