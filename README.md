@@ -468,6 +468,7 @@
 | [3324-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/Ritish532/LeetCode/tree/main/3324-find-the-sequence-of-strings-appeared-on-the-screen/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Ritish532/LeetCode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ritish532/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3955-valid-binary-strings-with-cost-limit](https://github.com/Ritish532/LeetCode/tree/main/3955-valid-binary-strings-with-cost-limit/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Ritish532/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -722,6 +723,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Ritish532/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/Ritish532/LeetCode/tree/main/2178-maximum-split-of-positive-even-integers/) | Medium |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Ritish532/LeetCode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
+| [3955-valid-binary-strings-with-cost-limit](https://github.com/Ritish532/LeetCode/tree/main/3955-valid-binary-strings-with-cost-limit/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -989,6 +991,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ritish532/LeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Ritish532/LeetCode/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Ritish532/LeetCode/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
+| [3955-valid-binary-strings-with-cost-limit](https://github.com/Ritish532/LeetCode/tree/main/3955-valid-binary-strings-with-cost-limit/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -996,6 +999,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/Ritish532/LeetCode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ritish532/LeetCode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Ritish532/LeetCode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+| [3955-valid-binary-strings-with-cost-limit](https://github.com/Ritish532/LeetCode/tree/main/3955-valid-binary-strings-with-cost-limit/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
