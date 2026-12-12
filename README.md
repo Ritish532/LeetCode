@@ -433,6 +433,7 @@
 | [0890-find-and-replace-pattern](https://github.com/Ritish532/LeetCode/tree/main/0890-find-and-replace-pattern/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ritish532/LeetCode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0936-stamping-the-sequence](https://github.com/Ritish532/LeetCode/tree/main/0936-stamping-the-sequence/) | Hard |
+| [0988-smallest-string-starting-from-leaf](https://github.com/Ritish532/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1002-find-common-characters](https://github.com/Ritish532/LeetCode/tree/main/1002-find-common-characters/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/Ritish532/LeetCode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1079-letter-tile-possibilities](https://github.com/Ritish532/LeetCode/tree/main/1079-letter-tile-possibilities/) | Medium |
@@ -717,6 +718,7 @@
 | [0526-beautiful-arrangement](https://github.com/Ritish532/LeetCode/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0784-letter-case-permutation](https://github.com/Ritish532/LeetCode/tree/main/0784-letter-case-permutation/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Ritish532/LeetCode/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [0988-smallest-string-starting-from-leaf](https://github.com/Ritish532/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1079-letter-tile-possibilities](https://github.com/Ritish532/LeetCode/tree/main/1079-letter-tile-possibilities/) | Medium |
 | [1286-iterator-for-combination](https://github.com/Ritish532/LeetCode/tree/main/1286-iterator-for-combination/) | Medium |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Ritish532/LeetCode/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
@@ -760,6 +762,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/Ritish532/LeetCode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Ritish532/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0988-smallest-string-starting-from-leaf](https://github.com/Ritish532/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Ritish532/LeetCode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -771,6 +774,7 @@
 | [0096-unique-binary-search-trees](https://github.com/Ritish532/LeetCode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Ritish532/LeetCode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0543-diameter-of-binary-tree](https://github.com/Ritish532/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0988-smallest-string-starting-from-leaf](https://github.com/Ritish532/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Ritish532/LeetCode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
@@ -808,6 +812,7 @@
 | [0797-all-paths-from-source-to-target](https://github.com/Ritish532/LeetCode/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Ritish532/LeetCode/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Ritish532/LeetCode/tree/main/0841-keys-and-rooms/) | Medium |
+| [0988-smallest-string-starting-from-leaf](https://github.com/Ritish532/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1034-coloring-a-border](https://github.com/Ritish532/LeetCode/tree/main/1034-coloring-a-border/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Ritish532/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Ritish532/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
