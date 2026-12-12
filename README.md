@@ -181,6 +181,7 @@
 | [0905-sort-array-by-parity](https://github.com/Ritish532/LeetCode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/Ritish532/LeetCode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0946-validate-stack-sequences](https://github.com/Ritish532/LeetCode/tree/main/0946-validate-stack-sequences/) | Medium |
+| [0980-unique-paths-iii](https://github.com/Ritish532/LeetCode/tree/main/0980-unique-paths-iii/) | Hard |
 | [1002-find-common-characters](https://github.com/Ritish532/LeetCode/tree/main/1002-find-common-characters/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/Ritish532/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1034-coloring-a-border](https://github.com/Ritish532/LeetCode/tree/main/1034-coloring-a-border/) | Medium |
@@ -653,6 +654,7 @@
 | [0695-max-area-of-island](https://github.com/Ritish532/LeetCode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/Ritish532/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0835-image-overlap](https://github.com/Ritish532/LeetCode/tree/main/0835-image-overlap/) | Medium |
+| [0980-unique-paths-iii](https://github.com/Ritish532/LeetCode/tree/main/0980-unique-paths-iii/) | Hard |
 | [1034-coloring-a-border](https://github.com/Ritish532/LeetCode/tree/main/1034-coloring-a-border/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Ritish532/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Ritish532/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -718,6 +720,7 @@
 | [0526-beautiful-arrangement](https://github.com/Ritish532/LeetCode/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0784-letter-case-permutation](https://github.com/Ritish532/LeetCode/tree/main/0784-letter-case-permutation/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Ritish532/LeetCode/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [0980-unique-paths-iii](https://github.com/Ritish532/LeetCode/tree/main/0980-unique-paths-iii/) | Hard |
 | [0988-smallest-string-starting-from-leaf](https://github.com/Ritish532/LeetCode/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1079-letter-tile-possibilities](https://github.com/Ritish532/LeetCode/tree/main/1079-letter-tile-possibilities/) | Medium |
 | [1286-iterator-for-combination](https://github.com/Ritish532/LeetCode/tree/main/1286-iterator-for-combination/) | Medium |
@@ -992,6 +995,7 @@
 | [0491-non-decreasing-subsequences](https://github.com/Ritish532/LeetCode/tree/main/0491-non-decreasing-subsequences/) | Medium |
 | [0526-beautiful-arrangement](https://github.com/Ritish532/LeetCode/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0784-letter-case-permutation](https://github.com/Ritish532/LeetCode/tree/main/0784-letter-case-permutation/) | Medium |
+| [0980-unique-paths-iii](https://github.com/Ritish532/LeetCode/tree/main/0980-unique-paths-iii/) | Hard |
 | [1310-xor-queries-of-a-subarray](https://github.com/Ritish532/LeetCode/tree/main/1310-xor-queries-of-a-subarray/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Ritish532/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Ritish532/LeetCode/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
@@ -1200,4 +1204,8 @@
 | ------- | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/Ritish532/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [1286-iterator-for-combination](https://github.com/Ritish532/LeetCode/tree/main/1286-iterator-for-combination/) | Medium |
+## Hamiltonian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0980-unique-paths-iii](https://github.com/Ritish532/LeetCode/tree/main/0980-unique-paths-iii/) | Hard |
 <!---LeetCode Topics End-->
