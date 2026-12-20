@@ -214,6 +214,7 @@
 | [1824-minimum-sideway-jumps](https://github.com/Ritish532/LeetCode/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Ritish532/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Ritish532/LeetCode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [1980-find-unique-binary-string](https://github.com/Ritish532/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2050-parallel-courses-iii](https://github.com/Ritish532/LeetCode/tree/main/2050-parallel-courses-iii/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ritish532/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ritish532/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -283,6 +284,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/Ritish532/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/Ritish532/LeetCode/tree/main/1593-split-a-string-into-the-max-number-of-unique-substrings/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Ritish532/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1980-find-unique-binary-string](https://github.com/Ritish532/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Ritish532/LeetCode/tree/main/2133-check-if-every-row-and-column-contains-all-numbers/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Ritish532/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2248-intersection-of-multiple-arrays](https://github.com/Ritish532/LeetCode/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
@@ -459,6 +461,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/Ritish532/LeetCode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/Ritish532/LeetCode/tree/main/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Ritish532/LeetCode/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [1980-find-unique-binary-string](https://github.com/Ritish532/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ritish532/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ritish532/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/Ritish532/LeetCode/tree/main/2138-divide-a-string-into-groups-of-size-k/) | Easy |
@@ -734,6 +737,7 @@
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Ritish532/LeetCode/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/Ritish532/LeetCode/tree/main/1593-split-a-string-into-the-max-number-of-unique-substrings/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Ritish532/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+| [1980-find-unique-binary-string](https://github.com/Ritish532/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/Ritish532/LeetCode/tree/main/2178-maximum-split-of-positive-even-integers/) | Medium |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Ritish532/LeetCode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 | [2698-find-the-punishment-number-of-an-integer](https://github.com/Ritish532/LeetCode/tree/main/2698-find-the-punishment-number-of-an-integer/) | Medium |
