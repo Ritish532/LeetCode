@@ -184,6 +184,7 @@
 | [0905-sort-array-by-parity](https://github.com/Ritish532/LeetCode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/Ritish532/LeetCode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0946-validate-stack-sequences](https://github.com/Ritish532/LeetCode/tree/main/0946-validate-stack-sequences/) | Medium |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/Ritish532/LeetCode/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 | [0980-unique-paths-iii](https://github.com/Ritish532/LeetCode/tree/main/0980-unique-paths-iii/) | Hard |
 | [1002-find-common-characters](https://github.com/Ritish532/LeetCode/tree/main/1002-find-common-characters/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/Ritish532/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -280,6 +281,7 @@
 | [0692-top-k-frequent-words](https://github.com/Ritish532/LeetCode/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0890-find-and-replace-pattern](https://github.com/Ritish532/LeetCode/tree/main/0890-find-and-replace-pattern/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/Ritish532/LeetCode/tree/main/0904-fruit-into-baskets/) | Medium |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/Ritish532/LeetCode/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 | [1002-find-common-characters](https://github.com/Ritish532/LeetCode/tree/main/1002-find-common-characters/) | Easy |
 | [1079-letter-tile-possibilities](https://github.com/Ritish532/LeetCode/tree/main/1079-letter-tile-possibilities/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Ritish532/LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -1194,6 +1196,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0164-maximum-gap](https://github.com/Ritish532/LeetCode/tree/main/0164-maximum-gap/) | Medium |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/Ritish532/LeetCode/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
